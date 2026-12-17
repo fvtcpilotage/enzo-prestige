@@ -245,7 +245,7 @@ textarea{min-height:110px;resize:vertical}
       <div class="det" id="rd"></div>
       <a class="pill" href="#reserver" id="rwa">Réserver ce trajet</a>
       <a class="lnk" href="#reserver">Demander un devis</a>
-      <small>Estimation indicative, prix confirmé par Enzo à la réservation.</small>
+      <small>Estimation indicative, prix confirmé par Enzo à la réservation. Le trajet est copié : collez-le dans WhatsApp.</small>
     </aside>
     <form id="sim" novalidate>
       <div class="grp"><span>Départ</span><div class="chips" id="from" role="group" aria-label="Départ"></div></div>
@@ -286,8 +286,8 @@ textarea{min-height:110px;resize:vertical}
     <div><i>3</i><strong>Enzo vous attend</strong><span>Accueil pancarte, bagages, et vous voyagez à l'arrière.</span></div>
   </div>
   <div class="cards">
-    <a class="cd" id="waLink" href="#reserver"><h3>WhatsApp</h3><p>Un message ou un appel. La voie la plus rapide.</p><span class="todo">Numéro à ajouter</span><span class="lnk">Écrire à Enzo</span></a>
-    <a class="cd" id="calLink" href="#reserver"><h3>Calendly</h3><p>Choisissez votre créneau en quelques clics.</p><span class="todo">Lien à ajouter</span><span class="lnk">Voir les disponibilités</span></a>
+    <a class="cd" id="waLink" href="https://wa.me/qr/WLFUQ5D5IETZA1"><h3>WhatsApp</h3><p>Un message ou un appel. La voie la plus rapide.</p><span class="lnk">Écrire à Enzo</span></a>
+    <a class="cd" id="calLink" href="https://calendly.com/enzoprestige-vtc/reservation"><h3>Calendly</h3><p>Choisissez votre créneau en quelques clics.</p><span class="lnk">Voir les disponibilités</span></a>
     <a class="cd" href="#devis"><h3>Devis gratuit</h3><p>Mariage, événement, longue distance.</p><span class="lnk">Remplir la demande</span></a>
     <form class="qf" id="devis" novalidate>
       <h3 style="font-size:28px">Demande de devis gratuite</h3>
@@ -335,7 +335,7 @@ textarea{min-height:110px;resize:vertical}
   <nav><a href="#chauffeur">Le chauffeur</a><a href="#voiture">La voiture</a><a href="#services">Services</a><a href="#estimer">Prix</a><a href="#reserver">Réserver</a><a href="#faq">FAQ</a></nav>
   <div>Enzo Prestige · Chauffeur VTC indépendant · Paris, Île-de-France et aéroports · © 2026</div>
 </footer>
-<a class="wa" href="#reserver" id="waFab" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.9.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.3z"/></svg></a>
+<a class="wa" href="https://wa.me/qr/WLFUQ5D5IETZA1" data-x id="waFab" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.9.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.3z"/></svg></a>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
@@ -343,8 +343,8 @@ textarea{min-height:110px;resize:vertical}
 <script>
 {
 // ===== À compléter : numéro WhatsApp (format international sans +) et lien Calendly =====
-const WA = "";   // ex. "33612345678"
-const CAL = "";  // ex. "https://calendly.com/enzo-prestige"
+const WA = "https://wa.me/qr/WLFUQ5D5IETZA1";
+const CAL = "https://calendly.com/enzoprestige-vtc/reservation";
 
 const $ = s => document.querySelector(s);
 const eur = n => n.toLocaleString('fr-FR',{maximumFractionDigits:0}) + ' €';
@@ -435,19 +435,21 @@ function calc(){
 }
 ['change','input'].forEach(ev => $('#sim').addEventListener(ev, calc)); calc();
 
-const waUrl = m => WA ? `https://wa.me/${WA}?text=${encodeURIComponent(m)}` : '#reserver';
+const waUrl = () => WA;
+const copy = m => { try { navigator.clipboard?.writeText(m).catch(()=>{}); } catch(e){} };
 $('#waLink').href = waUrl('Bonjour Enzo, je souhaite réserver une course.');
 $('#waFab').href = $('#waLink').href;
-document.querySelectorAll('[data-wa]').forEach(a => a.href = $('#waLink').href);
+document.querySelectorAll('[data-wa],#waLink,#waFab,#calLink').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+document.querySelectorAll('[data-wa]').forEach(a => a.href = WA);
 if(CAL) $('#calLink').href = CAL;
 document.querySelectorAll('.todo').forEach((e,i) => { if((i===0&&WA)||(i===1&&CAL)) e.remove(); });
-$('#rwa').addEventListener('click', e => { if(WA){ e.preventDefault(); location.href = waUrl(lastMsg); } });
+$('#rwa').href = WA; $('#rwa').target = '_blank'; $('#rwa').rel = 'noopener';
+$('#rwa').addEventListener('click', () => copy(lastMsg));
 $('#devis').addEventListener('submit', e => {
   e.preventDefault(); const ok = $('#qok'), n = $('#qn').value.trim(), t = $('#qt').value.trim();
   if(!n || !t){ ok.textContent = 'Indiquez au moins votre nom et votre téléphone.'; ok.classList.add('on'); return; }
   const m = `Demande de devis — ${n} (${t}) · ${$('#qs').value} · ${$('#qd').value||'date à préciser'} · ${$('#qm').value.trim()}`;
-  if(WA){ location.href = waUrl(m); ok.textContent = 'WhatsApp s\u2019ouvre avec votre demande pré-remplie.'; }
-  else ok.textContent = 'Aperçu : une fois le numéro ajouté, ce bouton ouvrira WhatsApp avec la demande pré-remplie.';
+  copy(m); window.open(WA, '_blank', 'noopener'); ok.textContent = 'Votre demande est copiée : collez-la dans la conversation WhatsApp qui vient de s\u2019ouvrir.';
   ok.classList.add('on');
 });
 
